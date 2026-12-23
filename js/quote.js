@@ -5,9 +5,11 @@ const EMAIL = "jaydenaj2003@gmail.com";
 const form = document.getElementById("quote-form");
 const statusEl = document.getElementById("quote-status");
 
-// "Get a quote" buttons link here as contact.html?package=Standard%20audit
-const wanted = new URLSearchParams(location.search).get("package");
-if (wanted && [...form.package.options].some((o) => o.value === wanted)) form.package.value = wanted;
+// Quote buttons link here with their choice, e.g. contact.html?package=Website%20build&pages=4
+const wanted = new URLSearchParams(location.search);
+if ([...form.package.options].some((o) => o.value === wanted.get("package"))) form.package.value = wanted.get("package");
+const pages = parseInt(wanted.get("pages"), 10);
+if (pages >= 1 && pages <= 10) form.message.value = `I'm interested in a ${pages} page website.`;
 
 const say = (kind, text) => {
   statusEl.className = kind;

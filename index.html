@@ -13,8 +13,9 @@
 <meta property="og:url" content="https://jagtechdigital.com/">
 <meta property="og:image" content="https://jagtechdigital.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#03110d">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Cpath d='M20 3 35 9v10c0 9-6.5 15.5-15 18C11.5 34.5 5 28 5 19V9Z' fill='%2306291c'/%3E%3Cpath d='M9 21h6l3-7 4 13 3-8h6' stroke='%233ddc84' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <script>document.documentElement.className = "js"</script>
@@ -24,7 +25,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3 35 9v10c0 9-6.5 15.5-15 18C11.5 34.5 5 28 5 19V9Z" fill="#06291c"/><path d="M9 21h6l3-7 4 13 3-8h6" stroke="#3ddc84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>JAG Tech</a>
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3 35 9v10c0 9-6.5 15.5-15 18C11.5 34.5 5 28 5 19V9Z" fill="#0d3b2c" stroke="#3ddc84" stroke-width="1.5"/><path d="M9 21h6l3-7 4 13 3-8h6" stroke="#3ddc84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>JAG Tech</a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="websites.html">Websites</a>
@@ -36,108 +37,122 @@
   </div>
 </header>
 <main id="main">
-<section class="hero sky">
+<section class="scene home"><picture><source media="(max-width: 800px)" srcset="img/3d-hero-m.webp"><img src="img/3d-hero.webp" width="2200" height="1240" alt="" fetchpriority="high"></picture>
   <div class="wrap">
-    <h1>A website that brings customers to your business</h1>
-    <p class="lede">I'm Jayden. I build websites for small businesses in South Florida, and I check the ones you already have for security, Google ranking and speed.</p>
-    <div class="row">
-      <a class="btn" href="contact.html">Get a free quote</a>
-      <a class="btn line" href="#prices">See prices</a>
-    </div>
-    <p class="note">Websites from $750. Audits from $99.</p>
-  </div>
-  <div class="stage">
-    <div class="browser">
-      <div class="bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <div class="tabs" role="group" aria-label="Choose a site I built">
-          <button type="button" data-site="salad-goddess" aria-pressed="true">Salad Goddess</button>
-          <button type="button" data-site="dent-and-scratch-guy" aria-pressed="false">Dent and Scratch Guy</button>
-        </div>
-        <div class="size" role="group" aria-label="Preview size">
-          <button type="button" data-size="desktop" aria-pressed="true" aria-label="Computer"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="3" width="16" height="11" rx="1.5"/><path d="M7 17.500h6"/></svg></button>
-          <button type="button" data-size="phone" aria-pressed="false" aria-label="Phone"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5.5" y="2" width="9" height="16" rx="2"/><path d="M9 15.300h2"/></svg></button>
-        </div>
-      </div>
-      <div class="screen"><img src="img/salad-goddess-desktop.jpg" width="1280" height="800" alt="Salad Goddess website on a computer" fetchpriority="high"></div>
-    </div>
-    <div class="pick left" aria-hidden="true"><b>Audit</b><ul><li><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 7 13.5 15 4.8"/></svg>Security</li><li><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 7 13.5 15 4.8"/></svg>Google ranking</li><li><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 7 13.5 15 4.8"/></svg>Speed</li><li><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 7 13.5 15 4.8"/></svg>Phones</li></ul></div>
-    <div class="pick right" aria-hidden="true"><b>Website</b><span>One page</span><div class="price">$750</div></div>
+    <h1>Websites that bring in customers</h1>
+    <p class="lede">I'm Jayden. I build fast, modern websites for South Florida businesses, and I find what's holding back the ones you already have.</p>
+    <div class="row"><a class="btn" href="contact.html">Get a free quote</a><a class="btn line" href="#price">Price my site</a></div>
   </div>
 </section>
+<ul class="facts wrap">
+  <li><b>5 days</b>to build a one page site, in business days</li>
+  <li><b>24 hours</b>to get your quote</li>
+  <li><b>6 areas</b>covered by my most complete audit</li>
+  <li><b>$0</b>for a quote, with no commitment</li>
+</ul>
 
-<section class="band" id="builds">
+<section class="band" id="price">
   <div class="wrap">
-    <div class="head"><h2>Start with a new site, or fix the one you have</h2></div>
-    <div class="doors">
-      <div class="door a">
-        <h3>I need a website</h3>
-        <p>A custom site designed for phones first, and easy for you to update once it's live.</p>
-        <ul class="ticks"><li>One page: $750</li><li>2–5 pages: $1,500</li><li>Extra pages: $300 each</li></ul>
-        <a class="btn" href="websites.html">See websites</a>
-      </div>
-      <div class="door b" id="audits">
-        <h3>I have a website</h3>
-        <p>An audit shows what's costing you customers, in plain English, with what to fix first.</p>
-        <ul class="ticks"><li>Starter: $99–149</li><li>Standard: $199–249</li><li>Local Business Bundle: $249–299</li></ul>
-        <a class="btn" href="audits.html">See audits</a>
+    <div class="head"><h2>Build your price</h2><p class="lede">Pick how many pages you need. You'll see the price and the timeline right away.</p></div>
+    <div class="builder" id="builds">
+      <div class="deck" aria-hidden="true"></div>
+      <div class="ctrl">
+        <div><label for="b-pages">Pages <output id="b-count" for="b-pages">4 pages</output></label>
+          <input id="b-pages" type="range" min="1" max="10" value="4"></div>
+        <label class="toggle" for="b-audit"><input id="b-audit" type="checkbox"><span>Add a Standard audit for $100<small>Normally $199–249</small></span></label>
+        <div class="total" aria-live="polite"><b id="b-price">$1,500</b><span>Ready in <strong id="b-days">7–10 business days</strong></span></div>
+        <a class="btn" id="b-go" href="contact.html?package=Website%20build">Get this quote</a>
+        <noscript><p>One page is $750. 2–5 pages are $1,500. Each page after that is $300.</p></noscript>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band tint" id="checks">
+<section class="layers" id="checks" aria-label="What an audit looks at">
+  <div class="pin"><div class="wrap">
+    <div><h2>Your website has layers. I check them all.</h2>
+      <ul class="lsteps">
+        <li class="on"><h3>What people see</h3><p>The layout, buttons and text, on phones and computers, for every visitor.</p></li>
+        <li><h3>What Google reads</h3><p>The titles, headings and local details that decide if you show up in search.</p></li>
+        <li><h3>How fast it loads</h3><p>The images, scripts and settings that make people wait.</p></li>
+        <li><h3>What keeps it safe</h3><p>The certificate, login pages and exposed files that attackers look for.</p></li>
+      </ul></div>
+    <div class="iso" aria-hidden="true"><div class="stack">
+      <div class="lay" style="--z:0"><svg viewBox="0 0 400 250" fill="none" aria-hidden="true"><g stroke="#1f5b48" stroke-width="1.5"><path d="M0 0v250"/><path d="M40 0v250"/><path d="M80 0v250"/><path d="M120 0v250"/><path d="M160 0v250"/><path d="M200 0v250"/><path d="M240 0v250"/><path d="M280 0v250"/><path d="M320 0v250"/><path d="M360 0v250"/><path d="M400 0v250"/><path d="M0 5h400"/><path d="M0 45h400"/><path d="M0 85h400"/><path d="M0 125h400"/><path d="M0 165h400"/><path d="M0 205h400"/><path d="M0 245h400"/></g><path d="M200 20 290 54v62c0 58-40 98-90 114-50-16-90-56-90-114V54Z" fill="#0d3b2c" stroke="#3ddc84" stroke-width="7"/><path d="M134 130h36l18-42 24 78 18-48h36" stroke="#ecfbf4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="lay" style="--z:1"><svg viewBox="0 0 400 250" fill="none" aria-hidden="true"><path d="M50 215a150 150 0 0 1 300 0" stroke="#1f5b48" stroke-width="26" stroke-linecap="round"/><path d="M50 215a150 150 0 0 1 238-122" stroke="#3ddc84" stroke-width="26" stroke-linecap="round"/><path d="m200 215 76-92" stroke="#ecfbf4" stroke-width="10" stroke-linecap="round"/><circle cx="200" cy="215" r="15" fill="#8ff0ee"/></svg></div><div class="lay" style="--z:2"><svg viewBox="0 0 400 250" fill="none" aria-hidden="true"><rect x="0" y="0" width="400" height="34" rx="17" fill="#174a3a"/><path d="M20 17h120" stroke="#8ff0ee" stroke-width="6" stroke-linecap="round"/><g stroke-linecap="round"><path d="M4 68h210M4 142h180M4 214h230" stroke="#3ddc84" stroke-width="11"/><path d="M4 90h340M4 106h280M4 164h330M4 180h250M4 236h300" stroke="#5c9a86" stroke-width="6"/></g></svg></div><div class="lay on" style="--z:3"><img src="img/salad-goddess-desktop.jpg" width="1280" height="800" alt="" loading="lazy"></div>
+    </div></div>
+  </div></div>
+</section>
+<section class="band" id="audits">
   <div class="wrap">
-    <div class="head"><h2>Six parts of your site I can check</h2><p class="lede">Many audits look at one thing. Mine can cover the whole site, so you know where you stand and what to do about it.</p></div>
+    <div class="head"><h2>Six ways your site could be losing customers</h2><p class="lede">An audit finds them and tells you what to fix first, in plain English.</p></div>
     <div class="six">
-      <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 4 32 9v9c0 8-5.5 13.5-13 16C11.5 31.5 6 26 6 18V9Z"/><path d="m13 19 4.5 4.500L26 14.5"/></svg><h3>Security</h3><p>Problems an attacker could use, found first.</p></div>
-      <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="17" r="11"/><path d="m25.5 25.5 8 8M12 19l4-4 3 3 4-5"/></svg><h3>Google ranking</h3><p>What keeps your pages from showing up in search.</p></div>
-      <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 27a14 14 0 1 1 28 0"/><path d="m19 27 7-9"/><path d="M5 27h4M29 27h4M19 13v3"/></svg><h3>Speed</h3><p>What makes visitors wait, and how to fix it.</p></div>
-      <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="3" width="18" height="32" rx="4"/><path d="M17 30h4"/></svg><h3>Phones</h3><p>How the site works on a small screen.</p></div>
-      <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="19" cy="7" r="3.5"/><path d="M7 14l12 2.500L31 14M19 16.500V23l-6 11M19 23l6 11"/></svg><h3>Accessibility</h3><p>Whether everyone can use it.</p></div>
-      <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 35S7 24 7 15a12 12 0 0 1 24 0c0 9-12 20-12 20Z"/><circle cx="19" cy="15" r="4.5"/></svg><h3>Local search</h3><p>Whether nearby customers can find you.</p></div>
+      <div class="tile"><img src="img/3d-shield.webp" width="400" height="400" alt="" loading="lazy"><h3>Security</h3><p>Problems an attacker could use, found first.</p></div>
+      <div class="tile"><img src="img/3d-search.webp" width="400" height="400" alt="" loading="lazy"><h3>Google ranking</h3><p>What keeps your pages from showing up in search.</p></div>
+      <div class="tile"><img src="img/3d-speed.webp" width="400" height="400" alt="" loading="lazy"><h3>Speed</h3><p>What makes visitors wait, and how to fix it.</p></div>
+      <div class="tile"><img src="img/3d-phones.webp" width="400" height="400" alt="" loading="lazy"><h3>Phones</h3><p>How the site works on a small screen.</p></div>
+      <div class="tile"><img src="img/3d-access.webp" width="400" height="400" alt="" loading="lazy"><h3>Accessibility</h3><p>Whether everyone can use it.</p></div>
+      <div class="tile"><img src="img/3d-pin.webp" width="400" height="400" alt="" loading="lazy"><h3>Local search</h3><p>Whether nearby customers can find you.</p></div>
     </div>
-    <p style="margin-top:40px"><a class="more" href="audits.html#areas">See everything that gets checked</a></p>
+    <div class="row" style="margin-top:36px"><a class="btn" href="audits.html">See audits from $99</a><a class="more" href="#check" style="margin-left:12px">Not sure? Take the 60 second check</a></div>
   </div>
 </section>
 
-<section class="band" id="process">
+<section class="band tight" id="work">
   <div class="wrap">
-    <div class="head"><h2>How it works</h2></div>
+    <div class="head"><h2>Real sites for real businesses</h2></div>
+    <div class="cases">
+    <article class="case">
+      <div class="shots"><div class="tilt"><img class="desk" src="img/salad-goddess-desktop.jpg" width="1280" height="800" alt="Salad Goddess home page on a computer" loading="lazy"><img class="mob" src="img/salad-goddess-phone.jpg" width="390" height="780" alt="Salad Goddess home page on a phone" loading="lazy"></div></div>
+      <div><h2>Salad Goddess</h2><p>A restaurant in Boynton Beach serving fresh bowls, loaded potatoes and wings.</p><ul class="ticks"><li>Full menu with food photos</li><li>Tap to call and order</li><li>Address and phone number up front</li></ul><a class="btn line" href="https://jag-tech.github.io/Salad-Goddess/">Visit the site</a></div>
+    </article>
+    <article class="case">
+      <div class="shots"><div class="tilt"><img class="desk" src="img/dent-and-scratch-guy-desktop.jpg" width="1280" height="800" alt="Dent and Scratch Guy home page on a computer" loading="lazy"><img class="mob" src="img/dent-and-scratch-guy-phone.jpg" width="390" height="780" alt="Dent and Scratch Guy home page on a phone" loading="lazy"></div></div>
+      <div><h2>Dent and Scratch Guy</h2><p>A mobile repair service that fixes dents and scratches at your home or work.</p><ul class="ticks"><li>Before and after gallery</li><li>Call button on every screen</li><li>Services and common questions</li></ul><a class="btn line" href="contact.html?package=Website%20build">Get a site like this</a></div>
+    </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="check">
+  <div class="wrap">
+    <div class="head"><h2>Check your website in 60 seconds</h2><p class="lede">Answer up to five questions and see what your business needs next. No email required.</p></div>
+    <div class="quiz">
+      <div class="qbox" id="quiz"><p class="q">Not sure what you need?</p><a class="btn" href="contact.html">Ask me</a></div>
+      <div class="spin"><img src="img/spin/12.webp" width="520" height="520" alt="JAG Tech shield" loading="lazy" draggable="false"><p>Drag to turn it</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene boat"><picture><source media="(max-width: 800px)" srcset="img/3d-boat-m.webp"><img src="img/3d-boat.webp" width="2000" height="1100" alt="" loading="lazy"></picture>
+  <div class="wrap">
+    <h2>Run a fishing charter?</h2>
+    <p class="lede">Booking platforms take a cut of the trips they sell you. Your own site gives regulars and referrals a place to book with you directly.</p>
+    <a class="btn" href="contact.html?package=Website%20build">Get a charter site</a>
+  </div>
+</section>
+<section class="band" id="process">
+  <div class="wrap"><div class="head"><h2>From first message to finished site</h2></div>
     <ol class="steps">
       <li><h3>Send your details</h3><p>Share your web address, or tell me about the site you need.</p></li>
       <li><h3>Get a quote</h3><p>I reply within 24 hours with a price. No commitment.</p></li>
       <li><h3>I do the work</h3><p>I check your site by hand and with professional tools, or build your new one.</p></li>
       <li><h3>You get the result</h3><p>Audits take 3–5 business days, one page sites take 5, and 2–5 page sites take 7–10. Bigger sites take 10+ business days.</p></li>
     </ol>
+    <div class="row" style="margin-top:44px"><a class="btn" href="contact.html">Start with a free quote</a></div>
   </div>
 </section>
 
-<section class="band" id="prices" style="padding-top:0">
+<section class="scene close"><picture><source media="(max-width: 800px)" srcset="img/3d-audit-m.webp"><img src="img/3d-audit.webp" width="2000" height="1100" alt="" loading="lazy"></picture>
   <div class="wrap">
-    <div class="head"><h2>Prices, up front</h2><p class="lede">Website prices go by the number of pages. Audit prices depend on the size of your site.</p></div>
-    <ul class="list">
-      <li><a href="websites.html#packages"><h3>One page website</h3><p>One polished page with your services, contact details and hours. Ready in 5 business days.</p><strong>$750</strong></a></li>
-      <li><a href="websites.html#packages"><h3>2–5 page website</h3><p>Home, About, Services or Menu, and Contact. Ready in 7–10 business days.</p><strong>$1,500</strong></a></li>
-      <li><a href="websites.html#packages"><h3>6–10 page website</h3><p>$300 for each page after the fifth. A 10-page site is $3,000. Takes 10+ business days.</p><strong>$1,800–3,000</strong></a></li>
-      <li><a href="audits.html#packages"><h3>Starter audit</h3><p>Google ranking, speed and phone checks, with a written report.</p><strong>$99–149</strong></a></li>
-      <li><a href="audits.html#packages"><h3>Standard audit</h3><p>Everything in Starter, plus security and accessibility.</p><strong>$199–249</strong></a></li>
-      <li><a href="audits.html#packages"><h3>Local Business Bundle</h3><p>Everything in Standard, plus local search and your Google Business Profile.</p><strong>$249–299</strong></a></li>
-    </ul>
-  </div>
-</section>
-
-<section class="close band">
-  <div class="wrap">
-    <div><h2>Find out what your website is missing</h2><p class="lede" style="color:var(--ink)">Send me your web address and I'll reply within 24 hours with a quote. No commitment.</p></div>
-    <a class="btn" href="contact.html">Get a free quote</a>
+    <h2>Your next customer is searching right now</h2><p class="lede">Tell me about your business. I'll reply within 24 hours with a price.</p>
+    <div class="row"><a class="btn" href="contact.html">Get a free quote</a><a class="btn line" href="index.html#price">Price my site</a></div>
   </div>
 </section>
 </main>
 <footer class="foot">
   <div class="wrap">
     <div>
-      <a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3 35 9v10c0 9-6.5 15.5-15 18C11.5 34.5 5 28 5 19V9Z" fill="#0a7445"/><path d="M9 21h6l3-7 4 13 3-8h6" stroke="#3ddc84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>JAG Tech</a>
+      <a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3 35 9v10c0 9-6.5 15.5-15 18C11.5 34.5 5 28 5 19V9Z" fill="#0d3b2c" stroke="#3ddc84" stroke-width="1.5"/><path d="M9 21h6l3-7 4 13 3-8h6" stroke="#3ddc84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>JAG Tech</a>
       <p>Websites and website audits for small businesses in South Florida.</p>
     </div>
     <ul>
@@ -147,11 +162,17 @@
     </ul>
     <ul>
       <li><a href="contact.html">Get a free quote</a></li>
+      <li><a href="index.html#price">Price your site</a></li>
       <li><a class="mail" href="mailto:jaydenaj2003@gmail.com">jaydenaj2003@gmail.com</a></li>
     </ul>
-    <p class="legal">&copy; 2026 JAG Tech</p>
+    <ul>
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="terms.html">Terms of use</a></li>
+    </ul>
+    <p class="end">&copy; 2026 JAG Tech</p>
   </div>
 </footer>
+<div class="dock"><a class="btn" href="contact.html">Get a free quote</a><a class="btn line" href="index.html#price">Price my site</a></div>
 <script src="js/site.js"></script>
 </body>
 </html>
