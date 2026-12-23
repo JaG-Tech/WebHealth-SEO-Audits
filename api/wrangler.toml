@@ -3,7 +3,7 @@ main = "worker.js"
 compatibility_date = "2026-11-01"
 
 [vars]
-ALLOWED_ORIGIN = "https://jagtechdigital.com"
+ALLOWED_ORIGIN = "https://jagtechdigital.com,https://www.jagtechdigital.com"
 TO_EMAIL = "jaydenaj2003@gmail.com"
 # Must be a sender verified in Resend, e.g. "JAG Tech <quotes@yourdomain.com>"
 FROM_EMAIL = "JAG Tech <onboarding@resend.dev>"

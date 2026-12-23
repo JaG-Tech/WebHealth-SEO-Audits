@@ -13,7 +13,7 @@ Cloudflare Worker that receives the quote form and emails it to you via Resend.
    npx wrangler deploy
    ```
 4. Wrangler prints your Worker URL (like `https://jag-tech-quote-api.<you>.workers.dev`).
-5. In `index.html`, set `QUOTE_API_URL` to `<that URL>/quote`, commit, and push.
+5. In `js/quote.js`, set `QUOTE_API_URL` to `<that URL>/quote`, commit, and push.
 
 ## Endpoint
 
