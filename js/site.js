@@ -14,7 +14,7 @@ menu.addEventListener("click", () => {
 
 // Price builder. Change prices here and in the HTML.
 const PRICE = { one: 750, upToFive: 1500, extra: 300, audit: 100 };
-const PAGES = ["Home", "Trips", "The boat", "Book", "Captain", "Catches", "Reviews", "Questions", "Marina", "Reports"];
+const PAGES = ["Home", "Services", "About", "Contact", "Gallery", "Reviews", "Questions", "Booking", "Locations", "News"];
 const range = $("#b-pages");
 if (range) {
   const deck = $(".deck"), audit = $("#b-audit");
@@ -40,26 +40,26 @@ if (range) {
   update();
 }
 
-// Commission calculator. Each coin is 5% of the fare.
-const fare = $("#k-fare");
-if (fare) {
-  const trips = $("#k-trips"), cut = $("#k-cut"), mine = $(".mine"), theirs = $(".theirs");
+// Lost customer calculator. Each coin is one customer out of 20.
+const look = $("#k-look");
+if (look) {
+  const lost = $("#k-lost"), sale = $("#k-sale"), mine = $(".mine"), theirs = $(".theirs");
   for (const pile of [mine, theirs]) pile.innerHTML = Array.from({ length: 20 }, (_, k) => `<i style="--k:${k}"></i>`).join("");
+  const people = (n) => (n === 1 ? "1 customer" : n + " customers");
   const update = () => {
-    const each = (+fare.value * +cut.value) / 100, month = each * trips.value, taken = cut.value / 5;
-    const pays = Math.ceil(PRICE.one / each);
-    for (const r of [fare, trips, cut]) r.style.setProperty("--f", ((r.value - r.min) / (r.max - r.min)) * 100 + "%");
-    $("#k-fare-o").textContent = money(+fare.value);
-    $("#k-trips-o").textContent = trips.value;
-    $("#k-cut-o").textContent = cut.value + "%";
-    $("#k-trip").textContent = money(each);
+    const gone = (look.value * lost.value) / 20, month = gone * sale.value;
+    for (const r of [look, lost, sale]) r.style.setProperty("--f", ((r.value - r.min) / (r.max - r.min)) * 100 + "%");
+    $("#k-look-o").textContent = look.value;
+    $("#k-lost-o").textContent = lost.value;
+    $("#k-sale-o").textContent = money(+sale.value);
+    $("#k-gone").textContent = people(gone);
     $("#k-month").textContent = money(month);
     $("#k-year").textContent = money(month * 12);
-    $("#k-pays").textContent = pays === 1 ? "The commission on one trip covers a $750 website." : `The commission on ${pays} trips covers a $750 website.`;
-    $$("i", mine).forEach((c, k) => c.classList.toggle("off", k >= 20 - taken));
-    $$("i", theirs).forEach((c, k) => c.classList.toggle("off", k >= taken));
+    $("#k-pays").textContent = `Winning back ${people(Math.ceil(PRICE.one / sale.value))} covers a $750 website.`;
+    $$("i", mine).forEach((c, k) => c.classList.toggle("off", k >= 20 - lost.value));
+    $$("i", theirs).forEach((c, k) => c.classList.toggle("off", k >= +lost.value));
   };
-  for (const r of [fare, trips, cut]) r.addEventListener("input", update);
+  for (const r of [look, lost, sale]) r.addEventListener("input", update);
   update();
 }
 
@@ -116,18 +116,17 @@ if (spin) {
 const quiz = $("#quiz");
 if (quiz) {
   const ASK = [
-    ["Does your charter have its own website?", ""],
-    ["Can customers book or request a trip on it?", "How customers book with you directly"],
-    ["Do you show up when you Google fishing charters in your city?", "Whether nearby customers can find you"],
-    ["Is it fast and easy to use on a phone?", "How your site works on phones"],
+    ["Does your business have its own website?", ""],
+    ["Does it work well on a phone?", "How your site works on phones"],
+    ["Do you show up when you Google your service and your city?", "Whether nearby customers can find you"],
+    ["Does it load within about three seconds?", "What is slowing your site down"],
     ["Do you know when its security was last checked?", "Whether an attacker could get in"],
   ];
   let answers = [];
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const button = (text, cls, fn) => { const b = el("button", cls, text); b.type = "button"; b.addEventListener("click", fn); return b; };
   const result = () => {
-    if (answers[0] === false) return { h: "Start with a one page site", p: "A one page site is $750 and takes 5 business days. It gives customers a place to see your trips and book with you directly.", pick: "Website build", go: "Get a website quote", pages: 1 };
-    if (answers[1] === false) return { h: "Your site needs a way to book", p: "Without one, regulars may go back to a booking site. Send me your web address and I'll tell you if yours needs a fix or a rebuild. I'd look at:", pick: "Website build", go: "Get a free quote" };
+    if (answers[0] === false) return { h: "Start with a one page site", p: "A one page site is $750 and takes 5 business days. It gives customers one place to find you, see what you do and call.", pick: "Website build", go: "Get a website quote", pages: 1 };
     if (answers[2] === false) return { h: "The Local Business Bundle fits you", p: "It covers the whole site, plus how you show up in local searches. $249–299. I'd look at:", pick: "Local Business Bundle" };
     if (answers[4] === false) return { h: "A Standard audit fits you", p: "It covers security, Google ranking, speed, phones and accessibility. $199–249. I'd look at:", pick: "Standard audit" };
     if (answers.includes(false)) return { h: "A Starter audit fits you", p: "It covers Google ranking, speed and phones. $99–149. I'd look at:", pick: "Starter audit" };
